@@ -14,7 +14,7 @@ Ethernet Switch.
 ---------------------
 ### Topology:
 A PC with Internet connection is connected to a laptop via Ethernet switch. PC is a gateway for the laptop to let it connect to the Internet 
-(http://postimg.org/image/5dmbjgnz7/)
+(http://postimg.org/image/baakja0v5/)
 
 --------------
 ## Step One : Configuring PC: ##
@@ -33,7 +33,7 @@ Please note that these IP addresses are set as below:
 
   $ sudo dhclient eth1 
 
-So the DHCP server allocate a public IP address to eth1. 
+So the PC will get a public IP address for eth1 from DHCP server 
 
 However, to set an IP address for eth2 we have to follow these steps: 
 
