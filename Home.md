@@ -27,7 +27,7 @@ LAN = eth2 with private IP yy.yy.yy.yy e.g. 192.168.3.2 netmask 255.255.255.0
  
 Please note that these IP addresses are set as below:  
 
-  To set the IP address for WAN we need to run 
+ To set the IP address for WAN we need to run 
 
   $ sudo ifconfig eth1 down
 
@@ -35,7 +35,7 @@ Please note that these IP addresses are set as below:
 
 So the PC will get a public IP address for eth1 from DHCP server 
 
-However, to set an IP address for eth2 we have to follow these steps: 
+However, to set a static IP address for eth2 we have to follow these steps: 
 
   $ sudo ifconfig eth2 down
 
