@@ -1,4 +1,4 @@
-![](http://postimg.org/image/5dmbjgnz7/)#Welcome to the Internet-connection-sharing wiki!#
+#Welcome to the Internet-connection-sharing wiki!
 
 Here I want to show you how you can connect a PC or a laptop computer (or more) to the internet while it has a private static IP address.
 -------------------- 
@@ -13,8 +13,7 @@ Ethernet Switch.
  
 ---------------------
 ### Topology:
-A PC with the Internet is connected to a laptop via Ethernet switch.
-![http://postimg.org/image/5dmbjgnz7/]
+![A PC with the Internet is connected to a laptop via Ethernet switch.]http://postimg.org/image/5dmbjgnz7/
 
 --------------
 ## Step One : Configuring PC: ##
