@@ -54,7 +54,7 @@ https://www.howtoforge.com/nat_iptables
 After following these steps the laptop can ping 8.8.8.8 which is the IP address of the google. But when we tried to connect to the google.com it didn't work. 
 
 ----------------------------
-## Step Five: ## 
+## Step Five: 
 So connect to google.com we needed to set the dns name server manually for the laptop network interface(eth0) as below: 
   $ vim /etc/network/interfaces
   auto eth0 
