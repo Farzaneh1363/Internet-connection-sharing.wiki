@@ -81,12 +81,12 @@ After that we need to make a route between these to interfaces. So we need to ad
 
     $ route add default gw 192.168.3.2
 
-Now we can ping PC using 192.168.3.2 from laptop. But there is no connection to the Internet via laptop. To do that we should follow next step. 
+Now we can ping PC using 192.168.3.2 from laptop. But there is no connection to the Internet from laptop. To do that we should follow next step. 
 
 --------------------------
 ## Step Four: Enabling IP Forwarding and NAT
 
-We use the information from this website, which helped us to Enabled them. 
+We use the information from this website, which helped us to enable them. 
 
 https://www.howtoforge.com/nat_iptables
 
