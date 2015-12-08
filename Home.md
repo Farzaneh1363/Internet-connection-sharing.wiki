@@ -14,7 +14,7 @@ Ethernet Switch.
 ---------------------
 ### Topology:
 A PC with the Internet is connected to a laptop via Ethernet switch.
-
+![](http://postimg.org/image/5dmbjgnz7/)
 
 --------------
 ## Step One : Configuring PC: ##
