@@ -27,13 +27,13 @@ LAN = eth2 with private IP yy.yy.yy.yy e.g. 192.168.3.2 netmask 255.255.255.0
  
 Please note that these IP addresses are set as below:  
 
- To set the IP address for WAN we need to run 
+ To set the IP address for WAN we need to run: 
 
     $ sudo ifconfig eth1 down
 
     $ sudo dhclient eth1 
 
-So the PC will get a public IP address for eth1 from DHCP server 
+So the PC will get a public IP address for eth1 from DHCP server. 
 
 However, to set a static IP address for eth2 we have to follow these steps: 
 
@@ -41,11 +41,25 @@ However, to set a static IP address for eth2 we have to follow these steps:
 
     $ sudo ifconfig eth2 192.168.3.2 netmask 255.255.255.0 up
 
+### another way:
+
 We also can set these configuration using:
 
     $ sudo vim /etc/network/interfaces
+---------------------------------
 
-and then write these information in a file
+    auto eth2 
+
+    iface eth2 inet static
+
+    iface 192.168.3.2
+
+    netmask 255.255.255.0
+
+and then write these information in the file, save and exit.
+(to save and exit from vim, first press "ESC" botton, then type "!wq".
+     
+
 
 --------------
 ## Step Two: Configuring laptop 
