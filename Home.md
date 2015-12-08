@@ -56,8 +56,8 @@ We also can set these configuration using:
 
     netmask 255.255.255.0
 
-and then write these information in the file, save and exit.
-(To save and exit from vim, first press "ESC" button, then type "!wq".)
+Then write these information in the file, save and exit.
+(To save and exit from vim, first press "ESC" button, then type ":wq!".)
      
 
 
