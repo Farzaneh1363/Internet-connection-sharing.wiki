@@ -97,6 +97,9 @@ So connect to google.com we needed to set the dns name server manually for the l
 
   dns-nameservers 8.8.8.8
 
+Note: every time you set the IP address you need to restart the network using: 
+
+sudo service network-manager restart
 
 Now enjoy your connection to the internet! :)
 
