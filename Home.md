@@ -29,9 +29,9 @@ Please note that these IP addresses are set as below:
 
  To set the IP address for WAN we need to run 
 
-  $ sudo ifconfig eth1 down
+    $ sudo ifconfig eth1 down
 
-  $ sudo dhclient eth1 
+    $ sudo dhclient eth1 
 
 So the PC will get a public IP address for eth1 from DHCP server 
 
