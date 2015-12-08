@@ -1,4 +1,4 @@
-#Welcome to the Internet-connection-sharing wiki!#
+![](http://postimg.org/image/5dmbjgnz7/)#Welcome to the Internet-connection-sharing wiki!#
 
 Here I want to show you how you can connect a PC or a laptop computer (or more) to the internet while it has a private static IP address.
 -------------------- 
