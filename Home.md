@@ -1,11 +1,16 @@
 #Welcome to the Internet-connection-sharing wiki!#
 
-Here I want to show you how you can connect a PC or a laptop computer to the internet while it has a private static IP address.
+Here I want to show you how you can connect a PC or a laptop computer (or more) to the internet while it has a private static IP address.
 -------------------- 
 ### OUR Requirements: 
-two PCs - one of them should have two Network Interface Cards. OS UBUNTU
+two PCs - one of them should have two Network Interface Cards. 
+
+OS UBUNTU
+
 Ethernet cables.
-Ethernet Switch. 
+
+Ethernet Switch.
+ 
 ---------------------
 ### OUR Topology: ###
 PC which is connected to the Internet is connected to a laptop via Ethernet switch.
