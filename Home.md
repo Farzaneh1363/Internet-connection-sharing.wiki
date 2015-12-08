@@ -59,7 +59,7 @@ We also can set these configuration using:
 Then write these information in the file, save and exit.
 (To save and exit from vim, first press "ESC" button, then type ":wq!".)
      
-
+Now you need to restart the network. 
 
 --------------
 ## Step Two: Configuring laptop 
