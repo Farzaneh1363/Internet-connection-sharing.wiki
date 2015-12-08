@@ -17,7 +17,7 @@ A PC with Internet connection is connected to a laptop via Ethernet switch. PC i
 (http://postimg.org/image/baakja0v5/)
 
 --------------
-## Step One : Configuring PC: ##
+## Step One : Configuring PC 
 
 As mentioned before we have two interfaces called eth1 and eth2.
  
@@ -48,7 +48,7 @@ We also can set these configuration using:
 and then write these information in a file
 
 --------------
-## Step Two: Configuring laptop ##
+## Step Two: Configuring laptop 
 
 we need to set a static IP address in laptop as well so the available interface in laptop is eth0:
  
@@ -70,16 +70,18 @@ After that we need to make a route between these to interfaces. So we need to ad
 Now we can ping PC using 192.168.3.2 from laptop. But there is no connection to the Internet via laptop. To do that we should follow next step. 
 
 --------------------------
-## Step Four: ##
-Enabling IP Forwarding and NAT. We use the information from this website, which helped us to Enabled them. 
+## Step Four: Enabling IP Forwarding and NAT
+
+We use the information from this website, which helped us to Enabled them. 
 
 https://www.howtoforge.com/nat_iptables
 
-After following these steps the laptop can ping 8.8.8.8 which is the IP address of the google. But when we tried to connect to the google.com it didn't work. 
+After following these steps the laptop can ping 8.8.8.8 which is the IP address of the google. But when we tried to connect to the Internet via web browser, it didn't work. 
 
 ----------------------------
-## Step Five: 
-So connect to google.com we needed to set the dns name server manually for the laptop network interface(eth0) as below: 
+## Step Five: Internet Connection via web Browser 
+
+So connect to the Internet via web browser using the dns name server of the websites, we needed to set the dns name server manually for the laptop network interface(eth0) as below: 
 
     $ vim /etc/network/interfaces
 
