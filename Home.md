@@ -1,18 +1,18 @@
-Welcome to the Internet-connection-sharing wiki!
+#Welcome to the Internet-connection-sharing wiki!#
 
 Here I want to show you how you can connect a PC or a laptop computer to the internet while it has a private static IP address.
 -------------------- 
-OUR Requirements: 
-two PCs - one of them should have two Network Interface Cards.
+###OUR Requirements:### 
+two PCs - one of them should have two Network Interface Cards. OS UBUNTU
 Ethernet cables.
 Ethernet Switch. 
 ---------------------
-OUR Topology: 
+###OUR Topology: ###
 PC which is connected to the Internet is connected to a laptop via Ethernet switch.
 ![](https://www.dropbox.com/s/7qrmix79mx2tzt9/Internet%20Sharing.jpg?dl=0)
 
 --------------
-Step One : Configuring PC: 
+##Step One : Configuring PC: ##
 
 A mentioned before we have two interfaces called eth1 and eth2. 
 WAN = eth1 with public IP xx.xx.xx.xx e.g. 10.82.31.75 netmask 255.255.255.224
@@ -30,7 +30,7 @@ We also can set these configuration using:
    and then write these information in a file)
 
 --------------
-Step Two: Configuring laptop
+##Step Two: Configuring laptop ##
 
 we need to set a static IP address in laptop as well so the available interface in laptop is eth0: 
   $ sudo ifconfig eth0 down
@@ -38,8 +38,33 @@ we need to set a static IP address in laptop as well so the available interface 
 This IP address should be in the same network as eth2 in PC. 
 
 -------------------------
-Step Three: Make a route between PC and laptop
+## Step Three: Make a route between PC and laptop ##
 
 After that we need to make a route between these to interfaces. So we need to add interfaces and gateway as below: 
   $ route add -net 192.168.3.0 netmask 255.255.255.0 dev eth0
   $ route add default gw 192.168.3.2
+Now we can ping PC using 192.168.3.2 from laptop. But there is no connection to the Internet via laptop. To do that we should follow next step. 
+
+--------------------------
+## Step Four: ##
+Enabling IP Forwarding and NAT. We use the information from this website, which helped us to Enabled them. 
+
+https://www.howtoforge.com/nat_iptables
+
+After following these steps the laptop can ping 8.8.8.8 which is the IP address of the google. But when we tried to connect to the google.com it didn't work. 
+
+----------------------------
+## Step Five: ## 
+So connect to google.com we needed to set the dns name server manually for the laptop network interface(eth0) as below: 
+  $ vim /etc/network/interfaces
+  auto eth0 
+  iface eth0 inet static
+  iface 192.168.3.12
+  netmask 255.255.255.0
+  gateway 192.168.3.2
+  dns-nameservers 130.102.2.15
+  dns-nameservers 8.8.8.8
+
+Now enjoy your connection to the internet! :)
+
+
