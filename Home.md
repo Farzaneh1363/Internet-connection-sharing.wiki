@@ -13,7 +13,7 @@ Ethernet Switch.
  
 ---------------------
 ### Topology:
-A PC is with the Internet is connected to a laptop via Ethernet switch.
+A PC with the Internet is connected to a laptop via Ethernet switch.
 
 
 --------------
