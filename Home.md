@@ -79,7 +79,7 @@ https://www.howtoforge.com/nat_iptables
 After following these steps the laptop can ping 8.8.8.8 which is the IP address of the google. But when we tried to connect to the Internet via web browser, it didn't work. 
 
 ----------------------------
-## Step Five: Internet Connection via web Browser 
+## Step Five: Internet Connection via Web Browser 
 
 So connect to the Internet via web browser using the dns name server of the websites, we needed to set the dns name server manually for the laptop network interface(eth0) as below: 
 
