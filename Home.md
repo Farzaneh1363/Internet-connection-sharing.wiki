@@ -21,7 +21,7 @@ A PC with Internet connection is connected to a laptop via Ethernet switch. PC i
 
 A mentioned before we have two interfaces called eth1 and eth2.
  
-WAN = eth1 with public IP xx.xx.xx.xx e.g. 10.82.31.75 netmask 255.255.255.224
+WAN = eth1 with public IP xx.xx.xx.xx e.g. 100.82.31.75 netmask 255.255.255.224
 
 LAN = eth2 with private IP yy.yy.yy.yy e.g. 192.168.3.2 netmask 255.255.255.0
  
