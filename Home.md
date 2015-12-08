@@ -19,13 +19,13 @@ A PC with Internet connection is connected to a laptop via Ethernet switch. PC i
 --------------
 ## Step One : Configuring PC: ##
 
-A mentioned before we have two interfaces called eth1 and eth2.
+As mentioned before we have two interfaces called eth1 and eth2.
  
 WAN = eth1 with public IP xx.xx.xx.xx e.g. 100.82.31.75 netmask 255.255.255.224
 
 LAN = eth2 with private IP yy.yy.yy.yy e.g. 192.168.3.2 netmask 255.255.255.0
  
-(Please note that these IP addresses set as below:  
+Please note that these IP addresses are set as below:  
 
   To set the IP address for WAN we need to run 
 
@@ -45,7 +45,7 @@ We also can set these configuration using:
 
   $ sudo vim /etc/network/interfaces
 
-   and then write these information in a file)
+   and then write these information in a file
 
 --------------
 ## Step Two: Configuring laptop ##
