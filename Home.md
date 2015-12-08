@@ -37,24 +37,24 @@ So the PC will get a public IP address for eth1 from DHCP server
 
 However, to set a static IP address for eth2 we have to follow these steps: 
 
-  $ sudo ifconfig eth2 down
+    $ sudo ifconfig eth2 down
 
-  $ sudo ifconfig eth2 192.168.3.2 netmask 255.255.255.0 up
+    $ sudo ifconfig eth2 192.168.3.2 netmask 255.255.255.0 up
 
 We also can set these configuration using:
 
-  $ sudo vim /etc/network/interfaces
+    $ sudo vim /etc/network/interfaces
 
-   and then write these information in a file
+and then write these information in a file
 
 --------------
 ## Step Two: Configuring laptop ##
 
 we need to set a static IP address in laptop as well so the available interface in laptop is eth0:
  
-  $ sudo ifconfig eth0 down
+    $ sudo ifconfig eth0 down
 
-  $ sudo ifconfig eth0 192.168.3.12 netmask 255.255.255.0 up
+    $ sudo ifconfig eth0 192.168.3.12 netmask 255.255.255.0 up
 
 This IP address should be in the same network as eth2 in PC. 
 
@@ -63,9 +63,9 @@ This IP address should be in the same network as eth2 in PC.
 
 After that we need to make a route between these to interfaces. So we need to add interfaces and gateway as below: 
 
-  $ route add -net 192.168.3.0 netmask 255.255.255.0 dev eth0
+    $ route add -net 192.168.3.0 netmask 255.255.255.0 dev eth0
 
-  $ route add default gw 192.168.3.2
+    $ route add default gw 192.168.3.2
 
 Now we can ping PC using 192.168.3.2 from laptop. But there is no connection to the Internet via laptop. To do that we should follow next step. 
 
@@ -81,25 +81,25 @@ After following these steps the laptop can ping 8.8.8.8 which is the IP address 
 ## Step Five: 
 So connect to google.com we needed to set the dns name server manually for the laptop network interface(eth0) as below: 
 
-  $ vim /etc/network/interfaces
+    $ vim /etc/network/interfaces
 
-  auto eth0 
+    auto eth0 
 
-  iface eth0 inet static
+    iface eth0 inet static
 
-  iface 192.168.3.12
+    iface 192.168.3.12
 
-  netmask 255.255.255.0
+    netmask 255.255.255.0
 
-  gateway 192.168.3.2
+    gateway 192.168.3.2
 
-  dns-nameservers 130.102.2.15
+    dns-nameservers 130.102.2.15
 
-  dns-nameservers 8.8.8.8
+    dns-nameservers 8.8.8.8
 
 Note: every time you set the IP address you need to restart the network using: 
 
-sudo service network-manager restart
+    sudo service network-manager restart
 
 Now enjoy your connection to the internet! :)
 
