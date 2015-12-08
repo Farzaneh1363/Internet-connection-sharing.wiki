@@ -2,17 +2,17 @@
 
 Here I want to show you how you can connect a PC or a laptop computer to the internet while it has a private static IP address.
 -------------------- 
-###OUR Requirements:### 
+### OUR Requirements: ### 
 two PCs - one of them should have two Network Interface Cards. OS UBUNTU
 Ethernet cables.
 Ethernet Switch. 
 ---------------------
-###OUR Topology: ###
+### OUR Topology: ###
 PC which is connected to the Internet is connected to a laptop via Ethernet switch.
 ![](https://www.dropbox.com/s/7qrmix79mx2tzt9/Internet%20Sharing.jpg?dl=0)
 
 --------------
-##Step One : Configuring PC: ##
+## Step One : Configuring PC: ##
 
 A mentioned before we have two interfaces called eth1 and eth2. 
 WAN = eth1 with public IP xx.xx.xx.xx e.g. 10.82.31.75 netmask 255.255.255.224
@@ -30,7 +30,7 @@ We also can set these configuration using:
    and then write these information in a file)
 
 --------------
-##Step Two: Configuring laptop ##
+## Step Two: Configuring laptop ##
 
 we need to set a static IP address in laptop as well so the available interface in laptop is eth0: 
   $ sudo ifconfig eth0 down
